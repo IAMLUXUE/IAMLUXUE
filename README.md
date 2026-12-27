@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=210&section=header&text=IAMLUXUE&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=AI%20%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%20%C2%B7%20Python%20%E5%90%8E%E7%AB%AF%20%C2%B7%20Agent%20%E5%B7%A5%E7%A8%8B&descAlignY=66&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=IAMLUXUE&fontSize=56&fontColor=ffffff&animation=fadeIn" />
 
 <a href="https://github.com/IAMLUXUE">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4F46E5&center=true&vCenter=true&width=600&lines=Hi%2C%20I%27m%20LXT%20%F0%9F%91%8B;AI%20%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%20%7C%20Python%20%E5%90%8E%E7%AB%AF%20%7C%20Agent%20%E5%B7%A5%E7%A8%8B;RAG%20%C2%B7%20LangGraph%20%C2%B7%20FastAPI%20%C2%B7%20Vue%203" alt="Typing SVG" />
