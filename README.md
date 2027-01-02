@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:164E63&height=200&section=header&text=Xuetao-Lu&fontSize=56&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:164E63&height=200&section=header&text=Xuetao%20Lu&fontSize=56&fontColor=ffffff&animation=fadeIn" />
 
 <a href="https://github.com/Xuetao-Lu">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4F46E5&center=true&vCenter=true&width=700&lines=Hi%2C%20I%27m%20Xuetao%20Lu;AI%20%26%20LLM%20Applications%20%C2%B7%20Agent%20Engineering;Python%20Backend%20%C2%B7%20RAG%20%C2%B7%20LangGraph%20%C2%B7%20FastAPI" alt="Typing SVG" />
